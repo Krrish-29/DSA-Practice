@@ -9,7 +9,7 @@ public:
         // and as well as start current size with 1 if the current char and s[i] stays same we increment current size
         // if not then we have to see if the current size is even then we can simply start a new seq from the s[i]
         // with size 1 if not then we have to spend one change to modify the s[i] to current char and reset the current
-        // char as well current size to # and 0 with chnagesMade ++
+        // char as well current size to # and 0 with changesMade ++
         int size = s.size(),changes = 0,currSize = 0;
         char currChar = '#';
         for(int i = 0; i < size; i++){
